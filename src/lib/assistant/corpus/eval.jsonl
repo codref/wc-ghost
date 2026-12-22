@@ -1,0 +1,260 @@
+{"text": "how safe is this website", "expect": "topic:sec-overview", "set": "paraphrase"}
+{"text": "should i trust a browser based pgp tool", "expect": "topic:sec-overview", "set": "paraphrase"}
+{"text": "is my stuff protected here", "expect": "topic:sec-overview", "set": "paraphrase"}
+{"text": "are my secrets safe with this page", "expect": "topic:sec-overview", "set": "paraphrase"}
+{"text": "is this thing trustworthy", "expect": "topic:sec-overview", "set": "paraphrase"}
+{"text": "does my text go to some server", "expect": "topic:sec-network", "set": "paraphrase"}
+{"text": "are you sending my messages somewhere", "expect": "topic:sec-network", "set": "paraphrase"}
+{"text": "does the page make any requests", "expect": "topic:sec-network", "set": "paraphrase"}
+{"text": "will this keep working without wifi", "expect": "topic:sec-network", "set": "paraphrase"}
+{"text": "do you spy on me", "expect": "topic:sec-network", "set": "paraphrase"}
+{"text": "is any of my info transmitted", "expect": "topic:sec-network", "set": "paraphrase"}
+{"text": "where exactly do my keys live", "expect": "topic:sec-storage", "set": "paraphrase"}
+{"text": "are my keys kept after i close the browser", "expect": "topic:sec-storage", "set": "paraphrase"}
+{"text": "is the private key written somewhere", "expect": "topic:sec-storage", "set": "paraphrase"}
+{"text": "what if i wipe my browser history", "expect": "topic:sec-storage", "set": "paraphrase"}
+{"text": "do you remember my keys between visits", "expect": "topic:sec-storage", "set": "paraphrase"}
+{"text": "how does the share link thing work", "expect": "topic:sec-links", "set": "paraphrase"}
+{"text": "can the shortener read my message", "expect": "topic:sec-links", "set": "paraphrase"}
+{"text": "is copying as a link secure", "expect": "topic:sec-links", "set": "paraphrase"}
+{"text": "what is in the decrypt url", "expect": "topic:sec-links", "set": "paraphrase"}
+{"text": "how long is the short link valid", "expect": "topic:sec-links", "set": "paraphrase"}
+{"text": "what risks remain when using this", "expect": "topic:sec-threats", "set": "paraphrase"}
+{"text": "could a virus grab my secret key", "expect": "topic:sec-threats", "set": "paraphrase"}
+{"text": "can a malicious extension see my messages", "expect": "topic:sec-threats", "set": "paraphrase"}
+{"text": "is it ok on a public computer", "expect": "topic:sec-threats", "set": "paraphrase"}
+{"text": "what are the limitations security wise", "expect": "topic:sec-threats", "set": "paraphrase"}
+{"text": "are you artificial intelligence", "expect": "topic:sec-assistant", "set": "paraphrase"}
+{"text": "is this a chatbot", "expect": "topic:sec-assistant", "set": "paraphrase"}
+{"text": "what kind of assistant are you", "expect": "topic:sec-assistant", "set": "paraphrase"}
+{"text": "are you powered by gpt", "expect": "topic:sec-assistant", "set": "paraphrase"}
+{"text": "who am i talking to", "expect": "topic:sec-assistant", "set": "paraphrase"}
+{"text": "what exactly is pgp", "expect": "topic:pgp-what", "set": "paraphrase"}
+{"text": "can you explain what openpgp is", "expect": "topic:pgp-what", "set": "paraphrase"}
+{"text": "pgp what is it", "expect": "topic:pgp-what", "set": "paraphrase"}
+{"text": "i have never heard of pgp what is it", "expect": "topic:pgp-what", "set": "paraphrase"}
+{"text": "whats gpg", "expect": "topic:pgp-what", "set": "paraphrase"}
+{"text": "why bother with pgp", "expect": "topic:pgp-why", "set": "paraphrase"}
+{"text": "isnt pgp old fashioned", "expect": "topic:pgp-why", "set": "paraphrase"}
+{"text": "why not use whatsapp instead", "expect": "topic:pgp-why", "set": "paraphrase"}
+{"text": "does anyone still use pgp", "expect": "topic:pgp-why", "set": "paraphrase"}
+{"text": "pgp is it still a thing", "expect": "topic:pgp-why", "set": "paraphrase"}
+{"text": "whats the difference between the public and the secret key", "expect": "topic:pgp-keypair", "set": "paraphrase"}
+{"text": "which one of my keys can i publish", "expect": "topic:pgp-keypair", "set": "paraphrase"}
+{"text": "is the private key the same as the secret key", "expect": "topic:pgp-keypair", "set": "paraphrase"}
+{"text": "what do i give to my friends public or private", "expect": "topic:pgp-keypair", "set": "paraphrase"}
+{"text": "how do public and private keys relate", "expect": "topic:pgp-keypair", "set": "paraphrase"}
+{"text": "what is that long fingerprint thing", "expect": "topic:pgp-fingerprint", "set": "paraphrase"}
+{"text": "why compare the fingerprint", "expect": "topic:pgp-fingerprint", "set": "paraphrase"}
+{"text": "is a short id unique", "expect": "topic:pgp-fingerprint", "set": "paraphrase"}
+{"text": "what is the key identifier", "expect": "topic:pgp-fingerprint", "set": "paraphrase"}
+{"text": "how is a fingerprint different from the id", "expect": "topic:pgp-fingerprint", "set": "paraphrase"}
+{"text": "what is the user id of a key", "expect": "topic:pgp-userid", "set": "paraphrase"}
+{"text": "can i put two emails on my key", "expect": "topic:pgp-userid", "set": "paraphrase"}
+{"text": "what is the uid field for", "expect": "topic:pgp-userid", "set": "paraphrase"}
+{"text": "does the name on a key mean anything", "expect": "topic:pgp-userid", "set": "paraphrase"}
+{"text": "do i really need a passphrase", "expect": "topic:pgp-passphrase", "set": "paraphrase"}
+{"text": "what makes a strong passphrase", "expect": "topic:pgp-passphrase", "set": "paraphrase"}
+{"text": "is it ok to leave the passphrase empty", "expect": "topic:pgp-passphrase", "set": "paraphrase"}
+{"text": "why should i protect my key with a password", "expect": "topic:pgp-passphrase", "set": "paraphrase"}
+{"text": "tips for choosing a passphrase", "expect": "topic:pgp-passphrase", "set": "paraphrase"}
+{"text": "does a key need an expiration date", "expect": "topic:pgp-expiry", "set": "paraphrase"}
+{"text": "what does revoking a key do", "expect": "topic:pgp-expiry", "set": "paraphrase"}
+{"text": "my key expired what does it mean", "expect": "topic:pgp-expiry", "set": "paraphrase"}
+{"text": "how long until my key expires", "expect": "topic:pgp-expiry", "set": "paraphrase"}
+{"text": "can a key be revoked", "expect": "topic:pgp-expiry", "set": "paraphrase"}
+{"text": "which algorithm is best", "expect": "topic:pgp-algorithms", "set": "paraphrase"}
+{"text": "should i pick rsa or curve25519", "expect": "topic:pgp-algorithms", "set": "paraphrase"}
+{"text": "is ecc safer than rsa", "expect": "topic:pgp-algorithms", "set": "paraphrase"}
+{"text": "what size rsa key should i use", "expect": "topic:pgp-algorithms", "set": "paraphrase"}
+{"text": "what are the unsafe curves", "expect": "topic:pgp-algorithms", "set": "paraphrase"}
+{"text": "what are subkeys for", "expect": "topic:pgp-subkeys", "set": "paraphrase"}
+{"text": "difference between primary and sub key", "expect": "topic:pgp-subkeys", "set": "paraphrase"}
+{"text": "the message mentions a key id i dont recognise", "expect": "topic:pgp-subkeys", "set": "paraphrase"}
+{"text": "what does ascii armored mean", "expect": "topic:pgp-armor", "set": "paraphrase"}
+{"text": "why does it say begin pgp message", "expect": "topic:pgp-armor", "set": "paraphrase"}
+{"text": "what is an .asc file", "expect": "topic:pgp-armor", "set": "paraphrase"}
+{"text": "what is armor in pgp", "expect": "topic:pgp-armor", "set": "paraphrase"}
+{"text": "should i encrypt or sign", "expect": "topic:pgp-sign-vs-encrypt", "set": "paraphrase"}
+{"text": "what is the difference between a signature and encryption", "expect": "topic:pgp-sign-vs-encrypt", "set": "paraphrase"}
+{"text": "does signing hide the message", "expect": "topic:pgp-sign-vs-encrypt", "set": "paraphrase"}
+{"text": "can i do both signing and encryption", "expect": "topic:pgp-sign-vs-encrypt", "set": "paraphrase"}
+{"text": "clearsigned versus detached", "expect": "topic:pgp-signature-types", "set": "paraphrase"}
+{"text": "when should i use a detached signature", "expect": "topic:pgp-signature-types", "set": "paraphrase"}
+{"text": "what is a clear signed message", "expect": "topic:pgp-signature-types", "set": "paraphrase"}
+{"text": "difference between clearsign and detach", "expect": "topic:pgp-signature-types", "set": "paraphrase"}
+{"text": "how can i find a key for an email address", "expect": "topic:pgp-keyserver", "set": "paraphrase"}
+{"text": "is there a directory of public keys", "expect": "topic:pgp-keyserver", "set": "paraphrase"}
+{"text": "what is keys.openpgp.org", "expect": "topic:pgp-keyserver", "set": "paraphrase"}
+{"text": "can i look up someone online by email", "expect": "topic:pgp-keyserver", "set": "paraphrase"}
+{"text": "how can i be sure the key is from my friend", "expect": "topic:pgp-trust", "set": "paraphrase"}
+{"text": "could someone give me a fake key", "expect": "topic:pgp-trust", "set": "paraphrase"}
+{"text": "what is the web of trust", "expect": "topic:pgp-trust", "set": "paraphrase"}
+{"text": "how do i make sure a key is legit", "expect": "topic:pgp-trust", "set": "paraphrase"}
+{"text": "why cant i open the message i sent", "expect": "topic:pgp-encrypt-self", "set": "paraphrase"}
+{"text": "how do i keep a copy i can read", "expect": "topic:pgp-encrypt-self", "set": "paraphrase"}
+{"text": "what does also encrypt to me do", "expect": "topic:pgp-encrypt-self", "set": "paraphrase"}
+{"text": "how does this tool work", "expect": "topic:app-overview", "set": "paraphrase"}
+{"text": "what can this app do", "expect": "topic:app-overview", "set": "paraphrase"}
+{"text": "give me an overview", "expect": "topic:app-overview", "set": "paraphrase"}
+{"text": "what are all these menu entries", "expect": "topic:app-overview", "set": "paraphrase"}
+{"text": "how do i get started with this app", "expect": "topic:app-overview", "set": "paraphrase"}
+{"text": "how can i encrypt a text", "expect": "topic:app-encrypt", "set": "paraphrase"}
+{"text": "what are the steps to encrypt", "expect": "topic:app-encrypt", "set": "paraphrase"}
+{"text": "how do i pick recipients", "expect": "topic:app-encrypt", "set": "paraphrase"}
+{"text": "is there a file size limit for encryption", "expect": "topic:app-encrypt", "set": "paraphrase"}
+{"text": "how can i decrypt something", "expect": "topic:app-decrypt", "set": "paraphrase"}
+{"text": "what are the steps to decrypt", "expect": "topic:app-decrypt", "set": "paraphrase"}
+{"text": "how do i read a pgp message here", "expect": "topic:app-decrypt", "set": "paraphrase"}
+{"text": "how does decrypting work", "expect": "topic:app-decrypt", "set": "paraphrase"}
+{"text": "how can i sign a text", "expect": "topic:app-sign", "set": "paraphrase"}
+{"text": "what are the steps to sign something", "expect": "topic:app-sign", "set": "paraphrase"}
+{"text": "how does signing work in this app", "expect": "topic:app-sign", "set": "paraphrase"}
+{"text": "how can i verify a signature", "expect": "topic:app-verify", "set": "paraphrase"}
+{"text": "what are the steps to check a signature", "expect": "topic:app-verify", "set": "paraphrase"}
+{"text": "what does a good signature tell me", "expect": "topic:app-verify", "set": "paraphrase"}
+{"text": "how do i get rid of a key", "expect": "topic:app-keyring", "set": "paraphrase"}
+{"text": "how can i import a contact key", "expect": "topic:app-keyring", "set": "paraphrase"}
+{"text": "what does the unsaved flag mean", "expect": "topic:app-keyring", "set": "paraphrase"}
+{"text": "how do i manage contacts", "expect": "topic:app-keyring", "set": "paraphrase"}
+{"text": "how can i generate a new key", "expect": "topic:app-generate", "set": "paraphrase"}
+{"text": "i want to know how to create a key", "expect": "topic:app-generate", "set": "paraphrase"}
+{"text": "how do i make my own pgp key", "expect": "topic:app-generate", "set": "paraphrase"}
+{"text": "what options do i have for a new key", "expect": "topic:app-generate", "set": "paraphrase"}
+{"text": "can i just drop a file on the page", "expect": "topic:app-routing", "set": "paraphrase"}
+{"text": "what happens when i paste a pgp block on the page", "expect": "topic:app-routing", "set": "paraphrase"}
+{"text": "does paste work anywhere", "expect": "topic:app-routing", "set": "paraphrase"}
+{"text": "are there keyboard shortcuts", "expect": "topic:app-shortcuts", "set": "paraphrase"}
+{"text": "which hotkeys exist", "expect": "topic:app-shortcuts", "set": "paraphrase"}
+{"text": "can i use the keyboard to switch screens", "expect": "topic:app-shortcuts", "set": "paraphrase"}
+{"text": "how do i make a backup", "expect": "topic:app-backup", "set": "paraphrase"}
+{"text": "how can i restore my keys from a file", "expect": "topic:app-backup", "set": "paraphrase"}
+{"text": "how to export everything", "expect": "topic:app-backup", "set": "paraphrase"}
+{"text": "where is the backup feature", "expect": "topic:app-backup", "set": "paraphrase"}
+{"text": "how do i change my default identity", "expect": "topic:app-default-identity", "set": "paraphrase"}
+{"text": "which key signs by default", "expect": "topic:app-default-identity", "set": "paraphrase"}
+{"text": "what is my default key", "expect": "topic:app-default-identity", "set": "paraphrase"}
+{"text": "how do i lock everything", "expect": "topic:app-lock", "set": "paraphrase"}
+{"text": "what does the lock button do", "expect": "topic:app-lock", "set": "paraphrase"}
+{"text": "how to forget my unlocked keys", "expect": "topic:app-lock", "set": "paraphrase"}
+{"text": "i cant remember my passphrase", "expect": "topic:situation-lost-passphrase", "set": "paraphrase"}
+{"text": "is there a way to reset my passphrase", "expect": "topic:situation-lost-passphrase", "set": "paraphrase"}
+{"text": "i lost the password for my key", "expect": "topic:situation-lost-passphrase", "set": "paraphrase"}
+{"text": "help i forgot my key password", "expect": "topic:situation-lost-passphrase", "set": "paraphrase"}
+{"text": "someone stole my private key", "expect": "topic:situation-compromised", "set": "paraphrase"}
+{"text": "my secret key got leaked online", "expect": "topic:situation-compromised", "set": "paraphrase"}
+{"text": "i think my key is compromised", "expect": "topic:situation-compromised", "set": "paraphrase"}
+{"text": "my key may have been exposed", "expect": "topic:situation-compromised", "set": "paraphrase"}
+{"text": "i would like to send erin a secret", "expect": "situation:write-to", "set": "paraphrase"}
+{"text": "encrypt a message for erin@example.com", "expect": "situation:write-to", "set": "paraphrase"}
+{"text": "can you help me write to erin securely", "expect": "situation:write-to", "set": "paraphrase"}
+{"text": "i need to send something confidential to my lawyer", "expect": "situation:write-to", "set": "paraphrase"}
+{"text": "send a private note to erin", "expect": "situation:write-to", "set": "paraphrase"}
+{"text": "someone sent me an encrypted email", "expect": "situation:received-message", "set": "paraphrase"}
+{"text": "i have got a pgp encrypted message", "expect": "situation:received-message", "set": "paraphrase"}
+{"text": "a friend sent me something encrypted", "expect": "situation:received-message", "set": "paraphrase"}
+{"text": "i received a secret message what now", "expect": "situation:received-message", "set": "paraphrase"}
+{"text": "a colleague sent me her public key", "expect": "situation:received-key", "set": "paraphrase"}
+{"text": "i was given a public key", "expect": "situation:received-key", "set": "paraphrase"}
+{"text": "bob gave me his public key what now", "expect": "situation:received-key", "set": "paraphrase"}
+{"text": "i got someones key file", "expect": "situation:received-key", "set": "paraphrase"}
+{"text": "i am completely new to this", "expect": "situation:new-user", "set": "paraphrase"}
+{"text": "this is my first time", "expect": "situation:new-user", "set": "paraphrase"}
+{"text": "i have no idea where to begin", "expect": "situation:new-user", "set": "paraphrase"}
+{"text": "i dont have any keys yet", "expect": "situation:new-user", "set": "paraphrase"}
+{"text": "i want to prove i wrote this", "expect": "situation:prove-authorship", "set": "paraphrase"}
+{"text": "i need to sign this document", "expect": "situation:prove-authorship", "set": "paraphrase"}
+{"text": "how can i show this came from me", "expect": "situation:prove-authorship", "set": "paraphrase"}
+{"text": "sign a text for me", "expect": "situation:prove-authorship", "set": "paraphrase"}
+{"text": "is this email really from bob", "expect": "situation:check-authorship", "set": "paraphrase"}
+{"text": "who signed this file", "expect": "situation:check-authorship", "set": "paraphrase"}
+{"text": "has this message been tampered with", "expect": "situation:check-authorship", "set": "paraphrase"}
+{"text": "verify whether this was signed by erin", "expect": "situation:check-authorship", "set": "paraphrase"}
+{"text": "i got a new computer", "expect": "situation:move-keys", "set": "paraphrase"}
+{"text": "i am switching to a different browser", "expect": "situation:move-keys", "set": "paraphrase"}
+{"text": "how do i get my keys onto my new laptop", "expect": "situation:move-keys", "set": "paraphrase"}
+{"text": "i changed my pc", "expect": "situation:move-keys", "set": "paraphrase"}
+{"text": "my key is gone", "expect": "situation:lost-key", "set": "paraphrase"}
+{"text": "i accidentally deleted my key", "expect": "situation:lost-key", "set": "paraphrase"}
+{"text": "all my keys vanished", "expect": "situation:lost-key", "set": "paraphrase"}
+{"text": "i cant find my keys anymore", "expect": "situation:lost-key", "set": "paraphrase"}
+{"text": "how is the weather in rome", "expect": "fallback", "set": "oos"}
+{"text": "tell me something funny", "expect": "fallback", "set": "oos"}
+{"text": "can you order food", "expect": "fallback", "set": "oos"}
+{"text": "who won the world cup", "expect": "fallback", "set": "oos"}
+{"text": "write a haiku", "expect": "fallback", "set": "oos"}
+{"text": "what is your age", "expect": "fallback", "set": "oos"}
+{"text": "whats the time", "expect": "fallback", "set": "oos"}
+{"text": "play a song", "expect": "fallback", "set": "oos"}
+{"text": "translate hello to german", "expect": "fallback", "set": "oos"}
+{"text": "what is the capital of italy", "expect": "fallback", "set": "oos"}
+{"text": "suggest a good book", "expect": "fallback", "set": "oos"}
+{"text": "how to bake bread", "expect": "fallback", "set": "oos"}
+{"text": "price of ethereum", "expect": "fallback", "set": "oos"}
+{"text": "book me a hotel", "expect": "fallback", "set": "oos"}
+{"text": "what is the meaning of everything", "expect": "fallback", "set": "oos"}
+{"text": "what is 3 times 7", "expect": "fallback", "set": "oos"}
+{"text": "remind me tomorrow", "expect": "fallback", "set": "oos"}
+{"text": "dance for me", "expect": "fallback", "set": "oos"}
+{"text": "how deep is the ocean", "expect": "fallback", "set": "oos"}
+{"text": "my car wont start", "expect": "fallback", "set": "oos"}
+{"text": "xyzzy", "expect": "fallback", "set": "oos"}
+{"text": "qwerty uiop", "expect": "fallback", "set": "oos"}
+{"text": "foo bar baz", "expect": "fallback", "set": "oos"}
+{"text": "i love cats", "expect": "fallback", "set": "oos"}
+{"text": "what is happening in the news", "expect": "fallback", "set": "oos"}
+{"text": "open google", "expect": "fallback", "set": "oos"}
+{"text": "update my phone", "expect": "fallback", "set": "oos"}
+{"text": "who is the prime minister", "expect": "fallback", "set": "oos"}
+{"text": "purple monkey dishwasher", "expect": "fallback", "set": "oos"}
+{"text": "hello world program in python", "expect": "fallback", "set": "oos"}
+{"text": "What leaves my browser?", "expect": "topic:sec-network", "set": "legacy"}
+{"text": "does this send my data to a server", "expect": "topic:sec-network", "set": "legacy"}
+{"text": "is this safe", "expect": "topic:sec-overview", "set": "legacy"}
+{"text": "where are my keys stored", "expect": "topic:sec-storage", "set": "legacy"}
+{"text": "what is PGP", "expect": "topic:pgp-what", "set": "legacy"}
+{"text": "why is pgp still used", "expect": "topic:pgp-why", "set": "legacy"}
+{"text": "difference between public and private key", "expect": "topic:pgp-keypair", "set": "legacy"}
+{"text": "what's a fingerprint", "expect": "topic:pgp-fingerprint", "set": "legacy"}
+{"text": "rsa or curve25519?", "expect": "topic:pgp-algorithms", "set": "legacy"}
+{"text": "should my key expire", "expect": "topic:pgp-expiry", "set": "legacy"}
+{"text": "detached vs clearsign", "expect": "topic:pgp-signature-types", "set": "legacy"}
+{"text": "who are you", "expect": "topic:sec-assistant", "set": "legacy"}
+{"text": "how does this work", "expect": "topic:app-overview", "set": "legacy"}
+{"text": "keyboard shortcuts", "expect": "topic:app-shortcuts", "set": "legacy"}
+{"text": "I forgot my passphrase", "expect": "topic:situation-lost-passphrase", "set": "legacy"}
+{"text": "my key was leaked", "expect": "topic:situation-compromised", "set": "legacy"}
+{"text": "I'm new here", "expect": "situation:new-user", "set": "legacy"}
+{"text": "I want to send a secret message to erin@example.com", "expect": "situation:write-to", "set": "legacy"}
+{"text": "I received an encrypted message", "expect": "situation:received-message", "set": "legacy"}
+{"text": "Bob sent me his public key", "expect": "situation:received-key", "set": "legacy"}
+{"text": "I need to sign a document", "expect": "situation:prove-authorship", "set": "legacy"}
+{"text": "is this really from Bob?", "expect": "situation:check-authorship", "set": "legacy"}
+{"text": "I bought a new laptop", "expect": "situation:move-keys", "set": "legacy"}
+{"text": "my keys disappeared", "expect": "situation:lost-key", "set": "legacy"}
+{"text": "is a password encrypted pgp message safe enough", "expect": "topic:pgp-symmetric", "set": "paraphrase"}
+{"text": "what does symmetric mean in openpgp", "expect": "topic:pgp-symmetric", "set": "paraphrase"}
+{"text": "can somebody brute force my password message", "expect": "topic:pgp-symmetric", "set": "paraphrase"}
+{"text": "how should i get the password to them", "expect": "topic:pgp-share-password", "set": "paraphrase"}
+{"text": "is it fine to text the password", "expect": "topic:pgp-share-password", "set": "paraphrase"}
+{"text": "can i paste the password next to the message", "expect": "topic:pgp-share-password", "set": "paraphrase"}
+{"text": "where do i switch to password encryption", "expect": "topic:app-password-encrypt", "set": "paraphrase"}
+{"text": "how to password protect my message in this tool", "expect": "topic:app-password-encrypt", "set": "paraphrase"}
+{"text": "where can i find the passwords i saved", "expect": "topic:app-shared-secrets", "set": "paraphrase"}
+{"text": "are my stored shared secrets protected", "expect": "topic:app-shared-secrets", "set": "paraphrase"}
+{"text": "my sister doesnt have any pgp keys", "expect": "situation:no-key-recipient", "set": "paraphrase"}
+{"text": "i need to send a secret but nobody has keys", "expect": "situation:no-key-recipient", "set": "paraphrase"}
+{"text": "encrypt it using a passphrase only", "expect": "situation:no-key-recipient", "set": "paraphrase"}
+{"text": "the client has no certificate", "expect": "situation:no-key-recipient", "set": "paraphrase"}
+{"text": "how can i stash my pgp message inside a jpeg", "expect": "topic:app-hide", "set": "paraphrase"}
+{"text": "put the encrypted text into a sound clip", "expect": "topic:app-hide", "set": "paraphrase"}
+{"text": "my friend sent a png with something hidden, how do i read it", "expect": "topic:app-hide", "set": "paraphrase"}
+{"text": "where is the reveal option for hidden messages", "expect": "topic:app-hide", "set": "paraphrase"}
+{"text": "i need a picture but i dont own any", "expect": "topic:app-stock-carriers", "set": "paraphrase"}
+{"text": "can i grab a free photo from the web for this", "expect": "topic:app-stock-carriers", "set": "paraphrase"}
+{"text": "where do the free sounds come from", "expect": "topic:app-stock-carriers", "set": "paraphrase"}
+{"text": "would anyone notice my message is in the photo", "expect": "topic:pgp-stego", "set": "paraphrase"}
+{"text": "is hiding enough or do i still need encryption", "expect": "topic:pgp-stego", "set": "paraphrase"}
+{"text": "how hard is it to spot data hidden in an image", "expect": "topic:pgp-stego", "set": "paraphrase"}
+{"text": "can i encrypt and tuck it into a picture in one step", "expect": "topic:app-hide", "set": "paraphrase"}
+{"text": "how do i open a wav that has a secret inside", "expect": "topic:app-hide", "set": "paraphrase"}

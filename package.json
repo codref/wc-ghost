@@ -1,0 +1,33 @@
+{
+  "name": "wc-ghost",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GHOST: the local, offline assistant of codref.org as a Vue 3 web component",
+  "license": "GPL-3.0",
+  "type": "module",
+  "author": "Davide Dal Farra <davide@codref.com>",
+  "module": "./dist/wc-ghost.js",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "build:site": "bash scripts/install-to-codref-org.sh",
+    "test": "vitest run",
+    "train:assistant": "node scripts/train-assistant.mjs",
+    "eval:assistant": "node scripts/eval-assistant.mjs --seeds 5",
+    "train:page": "node scripts/train-page.mjs",
+    "eval:page": "node scripts/eval-page.mjs",
+    "tune:page": "node scripts/tune-page.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "jsdom": "^26.0.0",
+    "vite": "^5.0.0",
+    "vitest": "^2.1.0"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}

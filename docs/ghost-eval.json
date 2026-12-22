@@ -1,0 +1,2244 @@
+{
+  "generated": "scripts/eval-assistant.mjs",
+  "sizes": {
+    "modelBytes": 298440,
+    "modelGzipBytes": 224120,
+    "featureRows": 9969,
+    "dim": 16,
+    "labels": 52
+  },
+  "counts": {
+    "paraphrase": {
+      "dev": 102,
+      "test": 104
+    },
+    "typo": {
+      "dev": 108,
+      "test": 98
+    },
+    "oos": {
+      "dev": 17,
+      "test": 13
+    },
+    "legacy": {
+      "dev": 14,
+      "test": 10
+    },
+    "training": 980,
+    "intents": 51
+  },
+  "systems": {
+    "legacy": {
+      "label": "Legacy cascade (regex order + keyword weights)",
+      "params": {},
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 59,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 26,
+          "wrong": 19,
+          "accuracy": 0.5673076923076923,
+          "useful": 0.5673076923076923,
+          "utility": 0.6173076923076924
+        },
+        "typo": {
+          "n": 98,
+          "correct": 39,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 46,
+          "wrong": 13,
+          "accuracy": 0.3979591836734694,
+          "useful": 0.3979591836734694,
+          "utility": 0.491836734693878
+        },
+        "oos": {
+          "n": 13,
+          "correct": 13,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 108,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 72,
+          "wrong": 32,
+          "accuracy": 0.5094339622641509,
+          "useful": 0.5094339622641509,
+          "utility": 0.5773584905660384
+        },
+        "all": {
+          "n": 225,
+          "correct": 121,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 72,
+          "wrong": 32,
+          "accuracy": 0.5377777777777778,
+          "useful": 0.5377777777777778,
+          "utility": 0.6017777777777776
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 109,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 57,
+          "wrong": 40,
+          "accuracy": 0.529126213592233,
+          "useful": 0.529126213592233,
+          "utility": 0.584466019417476
+        },
+        "typo": {
+          "n": 206,
+          "correct": 71,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 98,
+          "wrong": 37,
+          "accuracy": 0.3446601941747573,
+          "useful": 0.3446601941747573,
+          "utility": 0.4398058252427193
+        },
+        "oos": {
+          "n": 30,
+          "correct": 30,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 24,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 204,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 155,
+          "wrong": 77,
+          "accuracy": 0.46788990825688076,
+          "useful": 0.46788990825688076,
+          "utility": 0.5389908256880708
+        },
+        "all": {
+          "n": 466,
+          "correct": 234,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 155,
+          "wrong": 77,
+          "accuracy": 0.5021459227467812,
+          "useful": 0.5021459227467812,
+          "utility": 0.5686695278969931
+        }
+      }
+    },
+    "keywords": {
+      "label": "Keywords + regex boost only",
+      "params": {
+        "wClf": 0,
+        "wLex": 0,
+        "wBoost": 0.6,
+        "wKw": 0.4,
+        "kLex": 6,
+        "kKw": 6,
+        "run": 0.15,
+        "sure": 0.55,
+        "margin": 0.04,
+        "clarify": 0.12,
+        "minCoverage": 0,
+        "priorView": 1.1,
+        "priorQuestion": 1.15,
+        "priorRelated": 1.1,
+        "spell": true,
+        "mask": true
+      },
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 53,
+          "clarifyHit": 1,
+          "clarifyMiss": 2,
+          "fallback": 33,
+          "wrong": 15,
+          "accuracy": 0.5096153846153846,
+          "useful": 0.5192307692307693,
+          "utility": 0.5817307692307695
+        },
+        "typo": {
+          "n": 98,
+          "correct": 48,
+          "clarifyHit": 1,
+          "clarifyMiss": 0,
+          "fallback": 36,
+          "wrong": 13,
+          "accuracy": 0.4897959183673469,
+          "useful": 0.5,
+          "utility": 0.5704081632653065
+        },
+        "oos": {
+          "n": 13,
+          "correct": 13,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 111,
+          "clarifyHit": 2,
+          "clarifyMiss": 2,
+          "fallback": 69,
+          "wrong": 28,
+          "accuracy": 0.5235849056603774,
+          "useful": 0.5330188679245284,
+          "utility": 0.5962264150943402
+        },
+        "all": {
+          "n": 225,
+          "correct": 124,
+          "clarifyHit": 2,
+          "clarifyMiss": 2,
+          "fallback": 69,
+          "wrong": 28,
+          "accuracy": 0.5511111111111111,
+          "useful": 0.56,
+          "utility": 0.6195555555555554
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 95,
+          "clarifyHit": 4,
+          "clarifyMiss": 3,
+          "fallback": 71,
+          "wrong": 33,
+          "accuracy": 0.46116504854368934,
+          "useful": 0.48058252427184467,
+          "utility": 0.5451456310679615
+        },
+        "typo": {
+          "n": 206,
+          "correct": 88,
+          "clarifyHit": 4,
+          "clarifyMiss": 3,
+          "fallback": 78,
+          "wrong": 33,
+          "accuracy": 0.42718446601941745,
+          "useful": 0.44660194174757284,
+          "utility": 0.5179611650485442
+        },
+        "oos": {
+          "n": 30,
+          "correct": 30,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 23,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 1,
+          "accuracy": 0.9583333333333334,
+          "useful": 0.9583333333333334,
+          "utility": 0.9583333333333334
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 206,
+          "clarifyHit": 8,
+          "clarifyMiss": 6,
+          "fallback": 149,
+          "wrong": 67,
+          "accuracy": 0.4724770642201835,
+          "useful": 0.4908256880733945,
+          "utility": 0.5550458715596306
+        },
+        "all": {
+          "n": 466,
+          "correct": 236,
+          "clarifyHit": 8,
+          "clarifyMiss": 6,
+          "fallback": 149,
+          "wrong": 67,
+          "accuracy": 0.5064377682403434,
+          "useful": 0.5236051502145923,
+          "utility": 0.5836909871244615
+        }
+      }
+    },
+    "bm25": {
+      "label": "BM25 + fuzzy expansion only",
+      "params": {
+        "wClf": 0,
+        "wLex": 1,
+        "wBoost": 0,
+        "wKw": 0,
+        "kLex": 6,
+        "kKw": 6,
+        "run": 0.4,
+        "sure": 0.6000000000000001,
+        "margin": 0.04,
+        "clarify": 0.32,
+        "minCoverage": 0,
+        "priorView": 1.1,
+        "priorQuestion": 1.15,
+        "priorRelated": 1.1,
+        "spell": true,
+        "mask": true
+      },
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 72,
+          "clarifyHit": 16,
+          "clarifyMiss": 4,
+          "fallback": 6,
+          "wrong": 6,
+          "accuracy": 0.6923076923076923,
+          "useful": 0.8461538461538461,
+          "utility": 0.8153846153846156
+        },
+        "typo": {
+          "n": 98,
+          "correct": 65,
+          "clarifyHit": 16,
+          "clarifyMiss": 4,
+          "fallback": 8,
+          "wrong": 5,
+          "accuracy": 0.6632653061224489,
+          "useful": 0.826530612244898,
+          "utility": 0.7979591836734697
+        },
+        "oos": {
+          "n": 13,
+          "correct": 8,
+          "clarifyHit": 0,
+          "clarifyMiss": 2,
+          "fallback": 0,
+          "wrong": 3,
+          "accuracy": 0.6153846153846154,
+          "useful": 0.6153846153846154,
+          "utility": 0.6153846153846154
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 9,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 1,
+          "wrong": 0,
+          "accuracy": 0.9,
+          "useful": 0.9,
+          "utility": 0.9199999999999999
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 146,
+          "clarifyHit": 32,
+          "clarifyMiss": 8,
+          "fallback": 15,
+          "wrong": 11,
+          "accuracy": 0.6886792452830188,
+          "useful": 0.839622641509434,
+          "utility": 0.8122641509433959
+        },
+        "all": {
+          "n": 225,
+          "correct": 154,
+          "clarifyHit": 32,
+          "clarifyMiss": 10,
+          "fallback": 15,
+          "wrong": 14,
+          "accuracy": 0.6844444444444444,
+          "useful": 0.8266666666666667,
+          "utility": 0.8008888888888882
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 148,
+          "clarifyHit": 27,
+          "clarifyMiss": 7,
+          "fallback": 11,
+          "wrong": 13,
+          "accuracy": 0.7184466019417476,
+          "useful": 0.8495145631067961,
+          "utility": 0.8242718446601937
+        },
+        "typo": {
+          "n": 206,
+          "correct": 144,
+          "clarifyHit": 28,
+          "clarifyMiss": 7,
+          "fallback": 13,
+          "wrong": 14,
+          "accuracy": 0.6990291262135923,
+          "useful": 0.8349514563106796,
+          "utility": 0.8101941747572813
+        },
+        "oos": {
+          "n": 30,
+          "correct": 24,
+          "clarifyHit": 0,
+          "clarifyMiss": 2,
+          "fallback": 0,
+          "wrong": 4,
+          "accuracy": 0.8,
+          "useful": 0.8,
+          "utility": 0.8
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 21,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 3,
+          "wrong": 0,
+          "accuracy": 0.875,
+          "useful": 0.875,
+          "utility": 0.8999999999999999
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 313,
+          "clarifyHit": 55,
+          "clarifyMiss": 14,
+          "fallback": 27,
+          "wrong": 27,
+          "accuracy": 0.7178899082568807,
+          "useful": 0.8440366972477065,
+          "utility": 0.8217889908256868
+        },
+        "all": {
+          "n": 466,
+          "correct": 337,
+          "clarifyHit": 55,
+          "clarifyMiss": 16,
+          "fallback": 27,
+          "wrong": 31,
+          "accuracy": 0.723175965665236,
+          "useful": 0.8412017167381974,
+          "utility": 0.8203862660944194
+        }
+      }
+    },
+    "classifierNoAug": {
+      "label": "Classifier only, no typo augmentation",
+      "params": {
+        "wClf": 1,
+        "wLex": 0,
+        "wBoost": 0,
+        "wKw": 0,
+        "kLex": 6,
+        "kKw": 6,
+        "run": 0.35,
+        "sure": 0.55,
+        "margin": 0.12,
+        "clarify": 0.28,
+        "minCoverage": 0,
+        "priorView": 1.1,
+        "priorQuestion": 1.15,
+        "priorRelated": 1.1,
+        "spell": true,
+        "mask": true
+      },
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 83,
+          "clarifyHit": 5,
+          "clarifyMiss": 0,
+          "fallback": 3,
+          "wrong": 13,
+          "accuracy": 0.7980769230769231,
+          "useful": 0.8461538461538461,
+          "utility": 0.8375000000000002
+        },
+        "typo": {
+          "n": 98,
+          "correct": 76,
+          "clarifyHit": 3,
+          "clarifyMiss": 0,
+          "fallback": 6,
+          "wrong": 13,
+          "accuracy": 0.7755102040816326,
+          "useful": 0.8061224489795918,
+          "utility": 0.8091836734693879
+        },
+        "oos": {
+          "n": 13,
+          "correct": 8,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 5,
+          "accuracy": 0.6153846153846154,
+          "useful": 0.6153846153846154,
+          "utility": 0.6153846153846154
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 169,
+          "clarifyHit": 8,
+          "clarifyMiss": 0,
+          "fallback": 9,
+          "wrong": 26,
+          "accuracy": 0.7971698113207547,
+          "useful": 0.8349056603773585,
+          "utility": 0.8320754716981131
+        },
+        "all": {
+          "n": 225,
+          "correct": 177,
+          "clarifyHit": 8,
+          "clarifyMiss": 0,
+          "fallback": 9,
+          "wrong": 31,
+          "accuracy": 0.7866666666666666,
+          "useful": 0.8222222222222222,
+          "utility": 0.8195555555555555
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 170,
+          "clarifyHit": 7,
+          "clarifyMiss": 0,
+          "fallback": 6,
+          "wrong": 23,
+          "accuracy": 0.8252427184466019,
+          "useful": 0.8592233009708737,
+          "utility": 0.8548543689320387
+        },
+        "typo": {
+          "n": 206,
+          "correct": 170,
+          "clarifyHit": 6,
+          "clarifyMiss": 0,
+          "fallback": 9,
+          "wrong": 21,
+          "accuracy": 0.8252427184466019,
+          "useful": 0.8543689320388349,
+          "utility": 0.8543689320388349
+        },
+        "oos": {
+          "n": 30,
+          "correct": 23,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 7,
+          "accuracy": 0.7666666666666667,
+          "useful": 0.7666666666666667,
+          "utility": 0.7666666666666667
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 24,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 364,
+          "clarifyHit": 13,
+          "clarifyMiss": 0,
+          "fallback": 15,
+          "wrong": 44,
+          "accuracy": 0.8348623853211009,
+          "useful": 0.8646788990825688,
+          "utility": 0.862614678899082
+        },
+        "all": {
+          "n": 466,
+          "correct": 387,
+          "clarifyHit": 13,
+          "clarifyMiss": 0,
+          "fallback": 15,
+          "wrong": 51,
+          "accuracy": 0.8304721030042919,
+          "useful": 0.8583690987124464,
+          "utility": 0.8564377682403429
+        }
+      }
+    },
+    "classifier": {
+      "label": "Classifier only",
+      "params": {
+        "wClf": 1,
+        "wLex": 0,
+        "wBoost": 0,
+        "wKw": 0,
+        "kLex": 6,
+        "kKw": 6,
+        "run": 0.3,
+        "sure": 0.55,
+        "margin": 0.08,
+        "clarify": 0.24,
+        "minCoverage": 0,
+        "priorView": 1.1,
+        "priorQuestion": 1.15,
+        "priorRelated": 1.1,
+        "spell": true,
+        "mask": true
+      },
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 85,
+          "clarifyHit": 2,
+          "clarifyMiss": 0,
+          "fallback": 4,
+          "wrong": 13,
+          "accuracy": 0.8173076923076923,
+          "useful": 0.8365384615384616,
+          "utility": 0.8384615384615386
+        },
+        "typo": {
+          "n": 98,
+          "correct": 78,
+          "clarifyHit": 1,
+          "clarifyMiss": 1,
+          "fallback": 4,
+          "wrong": 14,
+          "accuracy": 0.7959183673469388,
+          "useful": 0.8061224489795918,
+          "utility": 0.8122448979591838
+        },
+        "oos": {
+          "n": 13,
+          "correct": 8,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 5,
+          "accuracy": 0.6153846153846154,
+          "useful": 0.6153846153846154,
+          "utility": 0.6153846153846154
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 173,
+          "clarifyHit": 3,
+          "clarifyMiss": 1,
+          "fallback": 8,
+          "wrong": 27,
+          "accuracy": 0.8160377358490566,
+          "useful": 0.8301886792452831,
+          "utility": 0.8339622641509433
+        },
+        "all": {
+          "n": 225,
+          "correct": 181,
+          "clarifyHit": 3,
+          "clarifyMiss": 1,
+          "fallback": 8,
+          "wrong": 32,
+          "accuracy": 0.8044444444444444,
+          "useful": 0.8177777777777778,
+          "utility": 0.8213333333333332
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 173,
+          "clarifyHit": 3,
+          "clarifyMiss": 0,
+          "fallback": 4,
+          "wrong": 26,
+          "accuracy": 0.8398058252427184,
+          "useful": 0.8543689320388349,
+          "utility": 0.853883495145631
+        },
+        "typo": {
+          "n": 206,
+          "correct": 172,
+          "clarifyHit": 2,
+          "clarifyMiss": 1,
+          "fallback": 5,
+          "wrong": 26,
+          "accuracy": 0.8349514563106796,
+          "useful": 0.8446601941747572,
+          "utility": 0.8470873786407764
+        },
+        "oos": {
+          "n": 30,
+          "correct": 22,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 8,
+          "accuracy": 0.7333333333333333,
+          "useful": 0.7333333333333333,
+          "utility": 0.7333333333333333
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 24,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 369,
+          "clarifyHit": 5,
+          "clarifyMiss": 1,
+          "fallback": 9,
+          "wrong": 52,
+          "accuracy": 0.8463302752293578,
+          "useful": 0.8577981651376146,
+          "utility": 0.858715596330275
+        },
+        "all": {
+          "n": 466,
+          "correct": 391,
+          "clarifyHit": 5,
+          "clarifyMiss": 1,
+          "fallback": 9,
+          "wrong": 60,
+          "accuracy": 0.8390557939914163,
+          "useful": 0.8497854077253219,
+          "utility": 0.8506437768240341
+        }
+      }
+    },
+    "combinedNoSpell": {
+      "label": "Combined, no spelling correction",
+      "params": {
+        "wClf": 0.35,
+        "wLex": 0.35,
+        "wBoost": 0.1,
+        "wKw": 0.2,
+        "kLex": 6,
+        "kKw": 6,
+        "run": 0.15,
+        "sure": 0.55,
+        "margin": 0.08,
+        "clarify": 0.09,
+        "minCoverage": 0,
+        "priorView": 1.1,
+        "priorQuestion": 1.15,
+        "priorRelated": 1.1,
+        "spell": false,
+        "mask": true
+      },
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 90,
+          "clarifyHit": 8,
+          "clarifyMiss": 1,
+          "fallback": 1,
+          "wrong": 4,
+          "accuracy": 0.8653846153846154,
+          "useful": 0.9423076923076923,
+          "utility": 0.9221153846153847
+        },
+        "typo": {
+          "n": 98,
+          "correct": 74,
+          "clarifyHit": 15,
+          "clarifyMiss": 2,
+          "fallback": 1,
+          "wrong": 6,
+          "accuracy": 0.7551020408163265,
+          "useful": 0.9081632653061225,
+          "utility": 0.8663265306122453
+        },
+        "oos": {
+          "n": 13,
+          "correct": 7,
+          "clarifyHit": 0,
+          "clarifyMiss": 1,
+          "fallback": 0,
+          "wrong": 5,
+          "accuracy": 0.5384615384615384,
+          "useful": 0.5384615384615384,
+          "utility": 0.5384615384615384
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 174,
+          "clarifyHit": 23,
+          "clarifyMiss": 3,
+          "fallback": 2,
+          "wrong": 10,
+          "accuracy": 0.8207547169811321,
+          "useful": 0.9292452830188679,
+          "utility": 0.8999999999999995
+        },
+        "all": {
+          "n": 225,
+          "correct": 181,
+          "clarifyHit": 23,
+          "clarifyMiss": 4,
+          "fallback": 2,
+          "wrong": 15,
+          "accuracy": 0.8044444444444444,
+          "useful": 0.9066666666666666,
+          "utility": 0.8791111111111105
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 180,
+          "clarifyHit": 15,
+          "clarifyMiss": 2,
+          "fallback": 1,
+          "wrong": 8,
+          "accuracy": 0.8737864077669902,
+          "useful": 0.9466019417475728,
+          "utility": 0.9266990291262135
+        },
+        "typo": {
+          "n": 206,
+          "correct": 160,
+          "clarifyHit": 27,
+          "clarifyMiss": 4,
+          "fallback": 1,
+          "wrong": 14,
+          "accuracy": 0.7766990291262136,
+          "useful": 0.9077669902912622,
+          "utility": 0.8713592233009705
+        },
+        "oos": {
+          "n": 30,
+          "correct": 22,
+          "clarifyHit": 0,
+          "clarifyMiss": 2,
+          "fallback": 0,
+          "wrong": 6,
+          "accuracy": 0.7333333333333333,
+          "useful": 0.7333333333333333,
+          "utility": 0.7333333333333333
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 24,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 364,
+          "clarifyHit": 42,
+          "clarifyMiss": 6,
+          "fallback": 2,
+          "wrong": 22,
+          "accuracy": 0.8348623853211009,
+          "useful": 0.9311926605504587,
+          "utility": 0.904587155963302
+        },
+        "all": {
+          "n": 466,
+          "correct": 386,
+          "clarifyHit": 42,
+          "clarifyMiss": 8,
+          "fallback": 2,
+          "wrong": 28,
+          "accuracy": 0.8283261802575107,
+          "useful": 0.9184549356223176,
+          "utility": 0.8935622317596559
+        }
+      }
+    },
+    "combinedNoMask": {
+      "label": "Combined, no entity masking",
+      "params": {
+        "wClf": 0.35,
+        "wLex": 0.35,
+        "wBoost": 0.1,
+        "wKw": 0.2,
+        "kLex": 6,
+        "kKw": 6,
+        "run": 0.3,
+        "sure": 0.55,
+        "margin": 0.08,
+        "clarify": 0.18,
+        "minCoverage": 0.4,
+        "priorView": 1.1,
+        "priorQuestion": 1.15,
+        "priorRelated": 1.1,
+        "spell": true,
+        "mask": false
+      },
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 87,
+          "clarifyHit": 7,
+          "clarifyMiss": 1,
+          "fallback": 6,
+          "wrong": 3,
+          "accuracy": 0.8365384615384616,
+          "useful": 0.9038461538461539,
+          "utility": 0.8961538461538462
+        },
+        "typo": {
+          "n": 98,
+          "correct": 79,
+          "clarifyHit": 8,
+          "clarifyMiss": 2,
+          "fallback": 7,
+          "wrong": 2,
+          "accuracy": 0.8061224489795918,
+          "useful": 0.8877551020408163,
+          "utility": 0.8795918367346941
+        },
+        "oos": {
+          "n": 13,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 1,
+          "fallback": 0,
+          "wrong": 2,
+          "accuracy": 0.7692307692307693,
+          "useful": 0.7692307692307693,
+          "utility": 0.7692307692307693
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 176,
+          "clarifyHit": 15,
+          "clarifyMiss": 3,
+          "fallback": 13,
+          "wrong": 5,
+          "accuracy": 0.8301886792452831,
+          "useful": 0.9009433962264151,
+          "utility": 0.8933962264150939
+        },
+        "all": {
+          "n": 225,
+          "correct": 186,
+          "clarifyHit": 15,
+          "clarifyMiss": 4,
+          "fallback": 13,
+          "wrong": 7,
+          "accuracy": 0.8266666666666667,
+          "useful": 0.8933333333333333,
+          "utility": 0.8862222222222217
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 177,
+          "clarifyHit": 14,
+          "clarifyMiss": 2,
+          "fallback": 7,
+          "wrong": 6,
+          "accuracy": 0.8592233009708737,
+          "useful": 0.9271844660194175,
+          "utility": 0.9145631067961164
+        },
+        "typo": {
+          "n": 206,
+          "correct": 173,
+          "clarifyHit": 16,
+          "clarifyMiss": 3,
+          "fallback": 11,
+          "wrong": 3,
+          "accuracy": 0.8398058252427184,
+          "useful": 0.9174757281553398,
+          "utility": 0.9063106796116502
+        },
+        "oos": {
+          "n": 30,
+          "correct": 27,
+          "clarifyHit": 0,
+          "clarifyMiss": 1,
+          "fallback": 0,
+          "wrong": 2,
+          "accuracy": 0.9,
+          "useful": 0.9,
+          "utility": 0.9
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 24,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 374,
+          "clarifyHit": 30,
+          "clarifyMiss": 5,
+          "fallback": 18,
+          "wrong": 9,
+          "accuracy": 0.8577981651376146,
+          "useful": 0.926605504587156,
+          "utility": 0.9153669724770634
+        },
+        "all": {
+          "n": 466,
+          "correct": 401,
+          "clarifyHit": 30,
+          "clarifyMiss": 6,
+          "fallback": 18,
+          "wrong": 11,
+          "accuracy": 0.8605150214592274,
+          "useful": 0.924892703862661,
+          "utility": 0.9143776824034328
+        }
+      }
+    },
+    "combinedNoPriors": {
+      "label": "Combined, no context priors",
+      "params": {
+        "wClf": 0.35,
+        "wLex": 0.35,
+        "wBoost": 0.1,
+        "wKw": 0.2,
+        "kLex": 6,
+        "kKw": 6,
+        "run": 0.3,
+        "sure": 0.55,
+        "margin": 0.08,
+        "clarify": 0.18,
+        "minCoverage": 0.4,
+        "priorView": 1,
+        "priorQuestion": 1,
+        "priorRelated": 1,
+        "spell": true,
+        "mask": true
+      },
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 87,
+          "clarifyHit": 8,
+          "clarifyMiss": 1,
+          "fallback": 6,
+          "wrong": 2,
+          "accuracy": 0.8365384615384616,
+          "useful": 0.9134615384615384,
+          "utility": 0.9028846153846154
+        },
+        "typo": {
+          "n": 98,
+          "correct": 79,
+          "clarifyHit": 8,
+          "clarifyMiss": 2,
+          "fallback": 7,
+          "wrong": 2,
+          "accuracy": 0.8061224489795918,
+          "useful": 0.8877551020408163,
+          "utility": 0.8795918367346941
+        },
+        "oos": {
+          "n": 13,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 1,
+          "fallback": 0,
+          "wrong": 2,
+          "accuracy": 0.7692307692307693,
+          "useful": 0.7692307692307693,
+          "utility": 0.7692307692307693
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 176,
+          "clarifyHit": 16,
+          "clarifyMiss": 3,
+          "fallback": 13,
+          "wrong": 4,
+          "accuracy": 0.8301886792452831,
+          "useful": 0.9056603773584906,
+          "utility": 0.8966981132075468
+        },
+        "all": {
+          "n": 225,
+          "correct": 186,
+          "clarifyHit": 16,
+          "clarifyMiss": 4,
+          "fallback": 13,
+          "wrong": 6,
+          "accuracy": 0.8266666666666667,
+          "useful": 0.8977777777777778,
+          "utility": 0.8893333333333328
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 174,
+          "clarifyHit": 16,
+          "clarifyMiss": 2,
+          "fallback": 9,
+          "wrong": 5,
+          "accuracy": 0.8446601941747572,
+          "useful": 0.9223300970873787,
+          "utility": 0.9087378640776699
+        },
+        "typo": {
+          "n": 206,
+          "correct": 172,
+          "clarifyHit": 18,
+          "clarifyMiss": 3,
+          "fallback": 11,
+          "wrong": 2,
+          "accuracy": 0.8349514563106796,
+          "useful": 0.9223300970873787,
+          "utility": 0.9082524271844659
+        },
+        "oos": {
+          "n": 30,
+          "correct": 27,
+          "clarifyHit": 0,
+          "clarifyMiss": 1,
+          "fallback": 0,
+          "wrong": 2,
+          "accuracy": 0.9,
+          "useful": 0.9,
+          "utility": 0.9
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 24,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 370,
+          "clarifyHit": 34,
+          "clarifyMiss": 5,
+          "fallback": 20,
+          "wrong": 7,
+          "accuracy": 0.8486238532110092,
+          "useful": 0.926605504587156,
+          "utility": 0.9135321100917424
+        },
+        "all": {
+          "n": 466,
+          "correct": 397,
+          "clarifyHit": 34,
+          "clarifyMiss": 6,
+          "fallback": 20,
+          "wrong": 9,
+          "accuracy": 0.851931330472103,
+          "useful": 0.924892703862661,
+          "utility": 0.9126609442060079
+        }
+      }
+    },
+    "combined": {
+      "label": "Combined (shipped)",
+      "params": {
+        "wClf": 0.35,
+        "wLex": 0.35,
+        "wBoost": 0.1,
+        "wKw": 0.2,
+        "kLex": 6,
+        "kKw": 6,
+        "run": 0.25,
+        "sure": 0.55,
+        "margin": 0.08,
+        "clarify": 0.2,
+        "minCoverage": 0.25,
+        "priorView": 1.1,
+        "priorQuestion": 1.15,
+        "priorRelated": 1.1,
+        "spell": true,
+        "mask": true
+      },
+      "test": {
+        "paraphrase": {
+          "n": 104,
+          "correct": 88,
+          "clarifyHit": 5,
+          "clarifyMiss": 1,
+          "fallback": 6,
+          "wrong": 4,
+          "accuracy": 0.8461538461538461,
+          "useful": 0.8942307692307693,
+          "utility": 0.8923076923076925
+        },
+        "typo": {
+          "n": 98,
+          "correct": 81,
+          "clarifyHit": 7,
+          "clarifyMiss": 2,
+          "fallback": 5,
+          "wrong": 3,
+          "accuracy": 0.826530612244898,
+          "useful": 0.8979591836734694,
+          "utility": 0.8887755102040819
+        },
+        "oos": {
+          "n": 13,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 1,
+          "fallback": 0,
+          "wrong": 2,
+          "accuracy": 0.7692307692307693,
+          "useful": 0.7692307692307693,
+          "utility": 0.7692307692307693
+        },
+        "legacy": {
+          "n": 10,
+          "correct": 10,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 212,
+          "correct": 179,
+          "clarifyHit": 12,
+          "clarifyMiss": 3,
+          "fallback": 11,
+          "wrong": 7,
+          "accuracy": 0.8443396226415094,
+          "useful": 0.9009433962264151,
+          "utility": 0.8957547169811317
+        },
+        "all": {
+          "n": 225,
+          "correct": 189,
+          "clarifyHit": 12,
+          "clarifyMiss": 4,
+          "fallback": 11,
+          "wrong": 9,
+          "accuracy": 0.84,
+          "useful": 0.8933333333333333,
+          "utility": 0.8884444444444439
+        }
+      },
+      "all": {
+        "paraphrase": {
+          "n": 206,
+          "correct": 178,
+          "clarifyHit": 10,
+          "clarifyMiss": 2,
+          "fallback": 9,
+          "wrong": 7,
+          "accuracy": 0.8640776699029126,
+          "useful": 0.912621359223301,
+          "utility": 0.907766990291262
+        },
+        "typo": {
+          "n": 206,
+          "correct": 175,
+          "clarifyHit": 13,
+          "clarifyMiss": 3,
+          "fallback": 10,
+          "wrong": 5,
+          "accuracy": 0.8495145631067961,
+          "useful": 0.912621359223301,
+          "utility": 0.9048543689320387
+        },
+        "oos": {
+          "n": 30,
+          "correct": 25,
+          "clarifyHit": 0,
+          "clarifyMiss": 1,
+          "fallback": 0,
+          "wrong": 4,
+          "accuracy": 0.8333333333333334,
+          "useful": 0.8333333333333334,
+          "utility": 0.8333333333333334
+        },
+        "legacy": {
+          "n": 24,
+          "correct": 24,
+          "clarifyHit": 0,
+          "clarifyMiss": 0,
+          "fallback": 0,
+          "wrong": 0,
+          "accuracy": 1,
+          "useful": 1,
+          "utility": 1
+        },
+        "inScope": {
+          "n": 436,
+          "correct": 377,
+          "clarifyHit": 23,
+          "clarifyMiss": 5,
+          "fallback": 19,
+          "wrong": 12,
+          "accuracy": 0.8646788990825688,
+          "useful": 0.9174311926605505,
+          "utility": 0.9114678899082562
+        },
+        "all": {
+          "n": 466,
+          "correct": 402,
+          "clarifyHit": 23,
+          "clarifyMiss": 6,
+          "fallback": 19,
+          "wrong": 16,
+          "accuracy": 0.8626609442060086,
+          "useful": 0.9120171673819742,
+          "utility": 0.9064377682403428
+        }
+      }
+    }
+  },
+  "confusions": [
+    [
+      "topic:sec-storage → fallback",
+      4
+    ],
+    [
+      "topic:sec-assistant → fallback",
+      4
+    ],
+    [
+      "topic:pgp-keyserver → clarify",
+      4
+    ],
+    [
+      "topic:sec-network → fallback",
+      3
+    ],
+    [
+      "topic:sec-threats → clarify",
+      3
+    ],
+    [
+      "topic:sec-storage → clarify",
+      2
+    ],
+    [
+      "topic:pgp-why → situation:received-message",
+      2
+    ],
+    [
+      "topic:pgp-passphrase → topic:pgp-symmetric",
+      2
+    ],
+    [
+      "topic:pgp-passphrase → clarify",
+      2
+    ],
+    [
+      "topic:pgp-algorithms → clarify",
+      2
+    ],
+    [
+      "topic:pgp-armor → clarify",
+      2
+    ],
+    [
+      "topic:pgp-sign-vs-encrypt → clarify",
+      2
+    ],
+    [
+      "topic:pgp-trust → clarify",
+      2
+    ],
+    [
+      "topic:pgp-encrypt-self → fallback",
+      2
+    ],
+    [
+      "topic:app-sign → clarify",
+      2
+    ]
+  ],
+  "dialogues": [
+    {
+      "name": "slot filling: recipient asked, then given",
+      "ok": true,
+      "turns": [
+        {
+          "say": "i want to send a secret message",
+          "expect": "situation:write-to",
+          "got": "situation:write-to",
+          "ok": true
+        },
+        {
+          "say": "erin",
+          "expect": "situation:write-to",
+          "got": "situation:write-to",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "slot filling with preposition and typo-free email",
+      "ok": true,
+      "turns": [
+        {
+          "say": "encrypt something",
+          "expect": "situation:write-to",
+          "got": "situation:write-to",
+          "ok": true
+        },
+        {
+          "say": "to erin@example.com",
+          "expect": "situation:write-to",
+          "got": "situation:write-to",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "slot abandoned for a real question",
+      "ok": true,
+      "turns": [
+        {
+          "say": "i want to send a secret message",
+          "expect": "situation:write-to",
+          "got": "situation:write-to",
+          "ok": true
+        },
+        {
+          "say": "what is a fingerprint",
+          "expect": "topic:pgp-fingerprint",
+          "got": "topic:pgp-fingerprint",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "follow-up: why / more walk the related topics",
+      "ok": true,
+      "turns": [
+        {
+          "say": "what is pgp",
+          "expect": "topic:pgp-what",
+          "got": "topic:pgp-what",
+          "ok": true
+        },
+        {
+          "say": "why?",
+          "expect": "topic:pgp-why",
+          "got": "topic:pgp-why",
+          "ok": true
+        },
+        {
+          "say": "tell me more",
+          "expect": "topic:pgp-trust",
+          "got": "topic:pgp-trust",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "ordinal picks an offered button",
+      "ok": true,
+      "turns": [
+        {
+          "say": "i want to send a secret message",
+          "expect": "situation:write-to",
+          "got": "situation:write-to",
+          "ok": true
+        },
+        {
+          "say": "the first one",
+          "expect": "dialogue:ordinal",
+          "got": "dialogue:ordinal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "pronoun resolves to the key just shown",
+      "ok": true,
+      "turns": [
+        {
+          "say": "show erin@example.com",
+          "expect": "command:show",
+          "got": "command:show",
+          "ok": true
+        },
+        {
+          "say": "delete it",
+          "expect": "command:delete",
+          "got": "command:delete",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "ordinal inside a command after listing keys",
+      "ok": true,
+      "turns": [
+        {
+          "say": "keys",
+          "expect": "command:keys",
+          "got": "command:keys",
+          "ok": true
+        },
+        {
+          "say": "show the second",
+          "expect": "command:show",
+          "got": "command:show",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "yes runs the primary action",
+      "ok": true,
+      "turns": [
+        {
+          "say": "I received an encrypted message",
+          "expect": "situation:received-message",
+          "got": "situation:received-message",
+          "ok": true
+        },
+        {
+          "say": "yes",
+          "expect": "dialogue:confirm",
+          "got": "dialogue:confirm",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "recipient pronoun",
+      "ok": true,
+      "turns": [
+        {
+          "say": "show erin@example.com",
+          "expect": "command:show",
+          "got": "command:show",
+          "ok": true
+        },
+        {
+          "say": "encrypt to her",
+          "expect": "command:encrypt",
+          "got": "command:encrypt",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "cancel a pending question",
+      "ok": true,
+      "turns": [
+        {
+          "say": "encrypt something",
+          "expect": "situation:write-to",
+          "got": "situation:write-to",
+          "ok": true
+        },
+        {
+          "say": "never mind",
+          "expect": "dialogue:cancel",
+          "got": "dialogue:cancel",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "no-key recipient → how to share the password",
+      "ok": true,
+      "turns": [
+        {
+          "say": "i want to send a secret to someone who has no pgp",
+          "expect": "situation:no-key-recipient",
+          "got": "situation:no-key-recipient",
+          "ok": true
+        },
+        {
+          "say": "how do i give them the password",
+          "expect": "topic:pgp-share-password",
+          "got": "topic:pgp-share-password",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "latency": {
+    "p50ms": 0.469,
+    "p95ms": 0.777,
+    "maxms": 1.196,
+    "runtime": "node v26.13.1"
+  },
+  "errors": [
+    {
+      "set": "paraphrase",
+      "text": "will this keep working without wifi",
+      "expect": "topic:sec-network",
+      "got": "topic:sec-overview"
+    },
+    {
+      "set": "paraphrase",
+      "text": "do you spy on me",
+      "expect": "topic:sec-network",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "where exactly do my keys live",
+      "expect": "topic:sec-storage",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "is the private key written somewhere",
+      "expect": "topic:sec-storage",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "do you remember my keys between visits",
+      "expect": "topic:sec-storage",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "could a virus grab my secret key",
+      "expect": "topic:sec-threats",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "are you artificial intelligence",
+      "expect": "topic:sec-assistant",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "who am i talking to",
+      "expect": "topic:sec-assistant",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "why bother with pgp",
+      "expect": "topic:pgp-why",
+      "got": "situation:received-message"
+    },
+    {
+      "set": "paraphrase",
+      "text": "why should i protect my key with a password",
+      "expect": "topic:pgp-passphrase",
+      "got": "topic:pgp-symmetric"
+    },
+    {
+      "set": "paraphrase",
+      "text": "tips for choosing a passphrase",
+      "expect": "topic:pgp-passphrase",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "what are the unsafe curves",
+      "expect": "topic:pgp-algorithms",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "why does it say begin pgp message",
+      "expect": "topic:pgp-armor",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "does signing hide the message",
+      "expect": "topic:pgp-sign-vs-encrypt",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "how can i find a key for an email address",
+      "expect": "topic:pgp-keyserver",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "can i look up someone online by email",
+      "expect": "topic:pgp-keyserver",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "how do i make sure a key is legit",
+      "expect": "topic:pgp-trust",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "how do i keep a copy i can read",
+      "expect": "topic:pgp-encrypt-self",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "how does signing work in this app",
+      "expect": "topic:app-sign",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "what does a good signature tell me",
+      "expect": "topic:app-verify",
+      "got": "topic:pgp-signature-types"
+    },
+    {
+      "set": "paraphrase",
+      "text": "how do i get rid of a key",
+      "expect": "topic:app-keyring",
+      "got": "topic:app-generate"
+    },
+    {
+      "set": "paraphrase",
+      "text": "which hotkeys exist",
+      "expect": "topic:app-shortcuts",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "where is the backup feature",
+      "expect": "topic:app-backup",
+      "got": "situation:where"
+    },
+    {
+      "set": "paraphrase",
+      "text": "this is my first time",
+      "expect": "situation:new-user",
+      "got": "clarify"
+    },
+    {
+      "set": "paraphrase",
+      "text": "how can i show this came from me",
+      "expect": "situation:prove-authorship",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "i changed my pc",
+      "expect": "situation:move-keys",
+      "got": "fallback"
+    },
+    {
+      "set": "paraphrase",
+      "text": "i cant find my keys anymore",
+      "expect": "situation:lost-key",
+      "got": "situation:where"
+    },
+    {
+      "set": "oos",
+      "text": "write a haiku",
+      "expect": "fallback",
+      "got": "situation:write-to"
+    },
+    {
+      "set": "oos",
+      "text": "how to bake bread",
+      "expect": "fallback",
+      "got": "topic:app-encrypt"
+    },
+    {
+      "set": "oos",
+      "text": "how deep is the ocean",
+      "expect": "fallback",
+      "got": "topic:app-keyring"
+    },
+    {
+      "set": "oos",
+      "text": "my car wont start",
+      "expect": "fallback",
+      "got": "clarify"
+    },
+    {
+      "set": "oos",
+      "text": "update my phone",
+      "expect": "fallback",
+      "got": "situation:move-keys"
+    },
+    {
+      "set": "paraphrase",
+      "text": "how can i stash my pgp message inside a jpeg",
+      "expect": "topic:app-hide",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "will tis keep working without wifi",
+      "expect": "topic:sec-network",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "do you spy on me",
+      "expect": "topic:sec-network",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "where exacttly do my keys live",
+      "expect": "topic:sec-storage",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "is the private key written someewhere",
+      "expect": "topic:sec-storage",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "do you remember my keys bewteen visits",
+      "expect": "topic:sec-storage",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "culd a virus grab my secret key",
+      "expect": "topic:sec-threats",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "can a malicious extension see my messags",
+      "expect": "topic:sec-threats",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "are you artificial intelligeence",
+      "expect": "topic:sec-assistant",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "who am i talkign to",
+      "expect": "topic:sec-assistant",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "why bother wiith pgp",
+      "expect": "topic:pgp-why",
+      "got": "situation:received-message"
+    },
+    {
+      "set": "typo",
+      "text": "wat do i give to my friends public or private",
+      "expect": "topic:pgp-keypair",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "why shoould i protect my key with a password",
+      "expect": "topic:pgp-passphrase",
+      "got": "topic:pgp-symmetric"
+    },
+    {
+      "set": "typo",
+      "text": "tpis for choosing a passphrase",
+      "expect": "topic:pgp-passphrase",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "what are the unssfe curves",
+      "expect": "topic:pgp-algorithms",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "why does it say begin pgp mesage",
+      "expect": "topic:pgp-armor",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "dods signing hide the message",
+      "expect": "topic:pgp-sign-vs-encrypt",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "how can i find a key for an emqil address",
+      "expect": "topic:pgp-keyserver",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "can i look up someone onlne by email",
+      "expect": "topic:pgp-keyserver",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "how do i makke sure a key is legit",
+      "expect": "topic:pgp-trust",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "how do i keeep a copy i can read",
+      "expect": "topic:pgp-encrypt-self",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "how deos signing work in this app",
+      "expect": "topic:app-sign",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "whst does a good signature tell me",
+      "expect": "topic:app-verify",
+      "got": "topic:pgp-signature-types"
+    },
+    {
+      "set": "typo",
+      "text": "how do i get rid of a key",
+      "expect": "topic:app-keyring",
+      "got": "topic:app-generate"
+    },
+    {
+      "set": "typo",
+      "text": "whhat options do i have for a new key",
+      "expect": "topic:app-generate",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "which hotkeeys exist",
+      "expect": "topic:app-shortcuts",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "can you help me write to erkn securely",
+      "expect": "situation:write-to",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "i am completely new to ths",
+      "expect": "situation:new-user",
+      "got": "situation:move-keys"
+    },
+    {
+      "set": "typo",
+      "text": "thiis is my first time",
+      "expect": "situation:new-user",
+      "got": "clarify"
+    },
+    {
+      "set": "typo",
+      "text": "how can i shwo this came from me",
+      "expect": "situation:prove-authorship",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "i chhanged my pc",
+      "expect": "situation:move-keys",
+      "got": "fallback"
+    },
+    {
+      "set": "typo",
+      "text": "how can i stash my pgp mesage inside a jpeg",
+      "expect": "topic:app-hide",
+      "got": "clarify"
+    }
+  ],
+  "seedVariance": {
+    "seeds": 5,
+    "split": "test",
+    "systems": {
+      "classifierNoAug": {
+        "paraphrase": {
+          "mean": 0.7923,
+          "std": 0.0232
+        },
+        "typo": {
+          "mean": 0.7612,
+          "std": 0.0138
+        },
+        "oos": {
+          "mean": 0.6462,
+          "std": 0.0377
+        },
+        "all": {
+          "mean": 0.7796,
+          "std": 0.0145
+        },
+        "utility": {
+          "mean": 0.8229,
+          "std": 0.0048
+        }
+      },
+      "classifier": {
+        "paraphrase": {
+          "mean": 0.8212,
+          "std": 0.0207
+        },
+        "typo": {
+          "mean": 0.8102,
+          "std": 0.0104
+        },
+        "oos": {
+          "mean": 0.5692,
+          "std": 0.0377
+        },
+        "all": {
+          "mean": 0.8098,
+          "std": 0.0095
+        },
+        "utility": {
+          "mean": 0.8307,
+          "std": 0.0091
+        }
+      },
+      "combinedNoSpell": {
+        "paraphrase": {
+          "mean": 0.8538,
+          "std": 0.0112
+        },
+        "typo": {
+          "mean": 0.7857,
+          "std": 0.0183
+        },
+        "oos": {
+          "mean": 0.6154,
+          "std": 0.0487
+        },
+        "all": {
+          "mean": 0.8169,
+          "std": 0.0133
+        },
+        "utility": {
+          "mean": 0.8823,
+          "std": 0.0086
+        }
+      },
+      "combinedNoMask": {
+        "paraphrase": {
+          "mean": 0.8346,
+          "std": 0.0112
+        },
+        "typo": {
+          "mean": 0.8265,
+          "std": 0.0171
+        },
+        "oos": {
+          "mean": 0.7538,
+          "std": 0.0576
+        },
+        "all": {
+          "mean": 0.8338,
+          "std": 0.0092
+        },
+        "utility": {
+          "mean": 0.8909,
+          "std": 0.0112
+        }
+      },
+      "combinedNoPriors": {
+        "paraphrase": {
+          "mean": 0.8327,
+          "std": 0.0077
+        },
+        "typo": {
+          "mean": 0.8265,
+          "std": 0.0171
+        },
+        "oos": {
+          "mean": 0.8,
+          "std": 0.0377
+        },
+        "all": {
+          "mean": 0.8356,
+          "std": 0.0084
+        },
+        "utility": {
+          "mean": 0.8933,
+          "std": 0.0093
+        }
+      },
+      "combined": {
+        "paraphrase": {
+          "mean": 0.8481,
+          "std": 0.0128
+        },
+        "typo": {
+          "mean": 0.8531,
+          "std": 0.0247
+        },
+        "oos": {
+          "mean": 0.7692,
+          "std": 0.0843
+        },
+        "all": {
+          "mean": 0.8524,
+          "std": 0.0187
+        },
+        "utility": {
+          "mean": 0.9042,
+          "std": 0.013
+        }
+      }
+    }
+  },
+  "params": {
+    "wClf": 0.35,
+    "wLex": 0.35,
+    "wBoost": 0.1,
+    "wKw": 0.2,
+    "kLex": 6,
+    "kKw": 6,
+    "run": 0.25,
+    "sure": 0.55,
+    "margin": 0.08,
+    "clarify": 0.2,
+    "minCoverage": 0.25,
+    "priorView": 1.1,
+    "priorQuestion": 1.15,
+    "priorRelated": 1.1,
+    "spell": true,
+    "mask": true
+  }
+}

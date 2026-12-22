@@ -1,0 +1,80 @@
+[
+  {
+    "name": "slot filling: recipient asked, then given",
+    "turns": [
+      { "say": "i want to send a secret message", "expect": "situation:write-to" },
+      { "say": "erin", "expect": "situation:write-to", "run": { "type": "navigate", "recipient": "erin" } }
+    ]
+  },
+  {
+    "name": "slot filling with preposition and typo-free email",
+    "turns": [
+      { "say": "encrypt something", "expect": "situation:write-to" },
+      { "say": "to erin@example.com", "expect": "situation:write-to", "run": { "type": "navigate", "recipient": "erin" } }
+    ]
+  },
+  {
+    "name": "slot abandoned for a real question",
+    "turns": [
+      { "say": "i want to send a secret message", "expect": "situation:write-to" },
+      { "say": "what is a fingerprint", "expect": "topic:pgp-fingerprint" }
+    ]
+  },
+  {
+    "name": "follow-up: why / more walk the related topics",
+    "turns": [
+      { "say": "what is pgp", "expect": "topic:pgp-what" },
+      { "say": "why?", "expect": "topic:pgp-why" },
+      { "say": "tell me more", "expect": "topic:pgp-trust" }
+    ]
+  },
+  {
+    "name": "ordinal picks an offered button",
+    "turns": [
+      { "say": "i want to send a secret message", "expect": "situation:write-to" },
+      { "say": "the first one", "expect": "dialogue:ordinal" }
+    ]
+  },
+  {
+    "name": "pronoun resolves to the key just shown",
+    "turns": [
+      { "say": "show erin@example.com", "expect": "command:show" },
+      { "say": "delete it", "expect": "command:delete", "run": { "type": "delete", "recipient": "erin" } }
+    ]
+  },
+  {
+    "name": "ordinal inside a command after listing keys",
+    "turns": [
+      { "say": "keys", "expect": "command:keys" },
+      { "say": "show the second", "expect": "command:show" }
+    ]
+  },
+  {
+    "name": "yes runs the primary action",
+    "turns": [
+      { "say": "I received an encrypted message", "expect": "situation:received-message" },
+      { "say": "yes", "expect": "dialogue:confirm", "run": { "type": "navigate" } }
+    ]
+  },
+  {
+    "name": "recipient pronoun",
+    "turns": [
+      { "say": "show erin@example.com", "expect": "command:show" },
+      { "say": "encrypt to her", "expect": "command:encrypt" }
+    ]
+  },
+  {
+    "name": "cancel a pending question",
+    "turns": [
+      { "say": "encrypt something", "expect": "situation:write-to" },
+      { "say": "never mind", "expect": "dialogue:cancel", "pending": false }
+    ]
+  },
+  {
+    "name": "no-key recipient → how to share the password",
+    "turns": [
+      { "say": "i want to send a secret to someone who has no pgp", "expect": "situation:no-key-recipient" },
+      { "say": "how do i give them the password", "expect": "topic:pgp-share-password" }
+    ]
+  }
+]

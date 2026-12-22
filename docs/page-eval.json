@@ -1,0 +1,284 @@
+{
+  "hand": {
+    "bm25 only": {
+      "n": 51,
+      "p1": 0.6470588235294118,
+      "p3": 0.8627450980392157,
+      "mrr": 0.7753812636165576,
+      "misses": [
+        {
+          "q": "how do I get yay?",
+          "gold": "Install yay",
+          "got": "Install Wayfire"
+        },
+        {
+          "q": "which server did you choose",
+          "gold": "The AX line of dedicated servers",
+          "got": "SSH to your server and deploy Ollama"
+        },
+        {
+          "q": "what cpu does the ax52 have",
+          "gold": "The AX line of dedicated servers",
+          "got": "Deploy Ollama"
+        },
+        {
+          "q": "how do I install ollama on the server",
+          "gold": "Deploy Ollama",
+          "got": "Use your model from a Jupyter Notebook remotely connected to the dedicated server via SSH"
+        },
+        {
+          "q": "command to download mixtral",
+          "gold": "Pull the Mixtral model",
+          "got": "Deploy Ollama"
+        },
+        {
+          "q": "what is ollama",
+          "gold": "Ollama",
+          "got": "Pull the Mixtral model"
+        },
+        {
+          "q": "how fast is the inference",
+          "gold": "Pretty decent performances",
+          "got": "Wooops! Hetzner does not provide any GPU"
+        },
+        {
+          "q": "test the model from the command line",
+          "gold": "Run a local model for inference and test",
+          "got": "Pull the Mixtral model"
+        },
+        {
+          "q": "how do I write the iso to a usb stick",
+          "gold": "Burn the image on an USB flash drive",
+          "got": "Let’s start!"
+        },
+        {
+          "q": "how do I encrypt the root partition",
+          "gold": "Preparing the root partition",
+          "got": "Configure the system"
+        },
+        {
+          "q": "what should I do after the install",
+          "gold": "Whats’ next, a useful checklist",
+          "got": "Install essential packages"
+        },
+        {
+          "q": "why use torrent",
+          "gold": "Use torrent for the download",
+          "got": "Install essential packages"
+        },
+        {
+          "q": "how do I start synapse",
+          "gold": "Run Synapse Homeserver",
+          "got": "Start Whatsapp bridge"
+        },
+        {
+          "q": "what goes in homeserver.yaml for the bridge",
+          "gold": "Configure Synapse for Whatsapp bridge",
+          "got": "You need a Matrix Homeserver"
+        },
+        {
+          "q": "where does the encryption happen",
+          "gold": "How It Works: A Quick Overview",
+          "got": "Two Workflows: Separate Password or One-Click Decryption"
+        },
+        {
+          "q": "which cipher does it use",
+          "gold": "The Encryption Details: AES-256-GCM and PBKDF2",
+          "got": "Why Your Passwords Never Touch the Backend"
+        },
+        {
+          "q": "how many pbkdf2 iterations",
+          "gold": "The Encryption Details: AES-256-GCM and PBKDF2",
+          "got": "Why Your Passwords Never Touch the Backend"
+        },
+        {
+          "q": "use cases for pasteref",
+          "gold": "Real-World Use Cases",
+          "got": "What This Means for You"
+        }
+      ]
+    },
+    "bm25 + rules (baseline)": {
+      "n": 51,
+      "p1": 0.8235294117647058,
+      "p3": 0.9019607843137255,
+      "mrr": 0.8799253034547153,
+      "misses": [
+        {
+          "q": "what cpu does the ax52 have",
+          "gold": "The AX line of dedicated servers",
+          "got": "Mixtral model"
+        },
+        {
+          "q": "how do I install ollama on the server",
+          "gold": "Deploy Ollama",
+          "got": "Use your model from a Jupyter Notebook remotely connected to the dedicated server via SSH"
+        },
+        {
+          "q": "command to download mixtral",
+          "gold": "Pull the Mixtral model",
+          "got": "Deploy Ollama"
+        },
+        {
+          "q": "what is ollama",
+          "gold": "Ollama",
+          "got": "Pull the Mixtral model"
+        },
+        {
+          "q": "how fast is the inference",
+          "gold": "Pretty decent performances",
+          "got": "Wooops! Hetzner does not provide any GPU"
+        },
+        {
+          "q": "test the model from the command line",
+          "gold": "Run a local model for inference and test",
+          "got": "Pull the Mixtral model"
+        },
+        {
+          "q": "how do I start synapse",
+          "gold": "Run Synapse Homeserver",
+          "got": "Start Whatsapp bridge"
+        },
+        {
+          "q": "where does the encryption happen",
+          "gold": "How It Works: A Quick Overview",
+          "got": "Two Workflows: Separate Password or One-Click Decryption"
+        },
+        {
+          "q": "use cases for pasteref",
+          "gold": "Real-World Use Cases",
+          "got": "What This Means for You"
+        }
+      ]
+    },
+    "boosted trees": {
+      "n": 51,
+      "p1": 0.8823529411764706,
+      "p3": 0.9411764705882353,
+      "mrr": 0.9162309368191722,
+      "misses": [
+        {
+          "q": "what cpu does the ax52 have",
+          "gold": "The AX line of dedicated servers",
+          "got": "Use the CPU, deploy Ollama, pull Mixtral, run"
+        },
+        {
+          "q": "command to download mixtral",
+          "gold": "Pull the Mixtral model",
+          "got": "Deploy Ollama"
+        },
+        {
+          "q": "how fast is the inference",
+          "gold": "Pretty decent performances",
+          "got": "Run a local model for inference and test"
+        },
+        {
+          "q": "why not use an llm api provider",
+          "gold": "Run your Large Language Models on Hetzner dedicated AX servers",
+          "got": "Query your model from API"
+        },
+        {
+          "q": "test the model from the command line",
+          "gold": "Run a local model for inference and test",
+          "got": "The AX line of dedicated servers"
+        },
+        {
+          "q": "where does the encryption happen",
+          "gold": "How It Works: A Quick Overview",
+          "got": "Two Workflows: Separate Password or One-Click Decryption"
+        }
+      ]
+    }
+  },
+  "generated": {
+    "bm25 only": {
+      "n": 333,
+      "p1": 0.6276276276276276,
+      "p3": 0.8228228228228228,
+      "mrr": 0.7410362743696076
+    },
+    "bm25 + rules (baseline)": {
+      "n": 333,
+      "p1": 0.8618618618618619,
+      "p3": 0.960960960960961,
+      "mrr": 0.9158944658944659
+    },
+    "boosted trees": {
+      "n": 333,
+      "p1": 0.924924924924925,
+      "p3": 0.978978978978979,
+      "mrr": 0.9533283283283285
+    }
+  },
+  "qtype": {
+    "rules": 0.8431372549019608,
+    "tree": 0.6666666666666666
+  },
+  "policy": {
+    "INTERCEPT_P": 0.7,
+    "FALLBACK_P": 0.45,
+    "onPage": {
+      "intercept": 35,
+      "fallback": 7,
+      "none": 9,
+      "right": 39
+    },
+    "offPage": {
+      "intercept": 3,
+      "fallback": 11,
+      "none": 106,
+      "grabbed": [
+        "tell me a joke @ run-llm-on-hetzner (p=0.89)",
+        "help @ whatsapp-matrix-bridge-synapse (p=0.77)",
+        "help @ pasteref-a-secure-pastebin (p=0.79)"
+      ],
+      "n": 120
+    }
+  },
+  "endToEnd": {
+    "intercept": 0.7,
+    "fallback": 0.45,
+    "maybe": 0.2,
+    "pageRight": 35,
+    "pageWrong": 3,
+    "pageMissed": 9,
+    "maybeRight": 3,
+    "maybeWrong": 0,
+    "optionRight": 1,
+    "optionWrong": 0,
+    "offTaken": 2,
+    "offMaybe": 2,
+    "n": 51,
+    "offN": 120,
+    "taken": [
+      "tell me a joke @ run-llm-on-hetzner",
+      "(maybe) what time is it @ run-llm-on-hetzner",
+      "(maybe) what time is it @ deploy-new-arch-linux-lucks-encrypted",
+      "(option) import a public key @ whatsapp-matrix-bridge-synapse",
+      "what time is it @ whatsapp-matrix-bridge-synapse"
+    ],
+    "missed": [
+      "command to download mixtral  → site:fallback",
+      "test the model from the command line  → topic:sec-links",
+      "cryptsetup command for luks  → fallback",
+      "what should I do after the install  → topic:sec-links",
+      "what goes in homeserver.yaml for the bridge  → topic:sec-network",
+      "where does the encryption happen  → topic:app-encrypt",
+      "why doesn't the server see my password  → clarify + \"On this page: Why Your Passwords Never Touch the Bac…\"",
+      "which cipher does it use  → topic:sec-network",
+      "what are the sharing workflows  → topic:sec-links",
+      "use cases for pasteref  → handoff:default"
+    ],
+    "offOption": 1
+  },
+  "qtypes": [
+    "howto",
+    "command",
+    "define",
+    "why",
+    "list",
+    "where",
+    "fact",
+    "yesno"
+  ]
+}
